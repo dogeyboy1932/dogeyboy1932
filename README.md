@@ -21,7 +21,7 @@ Building AI systems that turn emerging technology into real, measurable impact
 ---
 
 ### 💼 Experience
-<sub>Selected, 2025 onward. Full history on my <a href="https://akhilgogineni.lol/portfolio">wesbite</a>.</sub>
+<sub>Selected, 2025 onward. Full history on my <a href="https://akhilgogineni.lol/portfolio">website</a>.</sub>
 
 <table width="100%">
 <tr>
@@ -165,11 +165,11 @@ Building AI systems that turn emerging technology into real, measurable impact
 <tr>
 <td width="24%"><img src="https://www.google.com/s2/favicons?domain=aialignmentillinois.org&sz=128" width="26" /> <b><a href="https://aialignmentillinois.org/spring-2026/">AI Alignment @ Illinois</a></b></td>
 <td width="22%"><b>Co-Founder, VP</b><br><sub>Now Alumni Advisor</sub></td>
-<td width="54%">Built UIUC's first AI safety community from zero. Now 400+ members, 20 core, 7+ research projects. Co-ran an 8-week fellowship on RLHF, interpretability, and scalable oversight.</td>
+<td width="54%">Helped build UIUC's first AI safety community from zero. Now 400+ members, 20 core, 7+ research projects. Co-ran an 8-week fellowship on RLHF, interpretability, and scalable oversight.</td>
 </tr>
 <tr>
 <td><img src="https://www.google.com/s2/favicons?domain=sigphis.org&sz=128" width="26" /> <b><a href="https://sigphis.org/">Sigma Phi Delta ΣΦΔ</a></b></td>
-<td><b>Brother</b></td>
+<td><b>Active/Brother</b><br><sub>Now Alum</sub></td>
 <td>International social-professional fraternity for engineers.</td>
 </tr>
 <tr>
